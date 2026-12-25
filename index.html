@@ -1,164 +1,187 @@
 <!doctype html>
-<html lang="en">
-  <head>
-    <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>xPoster Privacy Policy</title>
-    <style>
-      :root {
-        color-scheme: light;
-        --paper: #fbfaf7;
-        --ink: #201f1b;
-        --muted: #6b665e;
-        --line: #d8d2c6;
-        --signal: #2f6f68;
-      }
-
-      * {
-        box-sizing: border-box;
-      }
-
-      body {
-        margin: 0;
-        background: var(--paper);
-        color: var(--ink);
-        font: 16px/1.65 ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
-        letter-spacing: 0;
-      }
-
-      main {
-        width: min(840px, calc(100vw - 36px));
-        margin: 0 auto;
-        padding: 56px 0 72px;
-      }
-
-      header {
-        border-bottom: 1px solid var(--line);
-        margin-bottom: 28px;
-        padding-bottom: 20px;
-      }
-
-      h1 {
-        margin: 0 0 8px;
-        font-size: clamp(32px, 5vw, 54px);
-        line-height: 1;
-        letter-spacing: 0;
-      }
-
-      h2 {
-        margin: 34px 0 10px;
-        color: var(--signal);
-        font-size: 20px;
-        line-height: 1.2;
-      }
-
-      p,
-      ul {
-        margin: 0 0 16px;
-      }
-
-      ul {
-        padding-left: 22px;
-      }
-
-      a {
-        color: var(--signal);
-      }
-
-      .date {
-        color: var(--muted);
-        font-weight: 700;
-      }
-    </style>
-  </head>
-  <body>
-    <main>
-      <header>
-        <h1>xPoster Privacy Policy</h1>
-        <p class="date">Effective date: May 21, 2026</p>
-      </header>
-
-      <p>
-        xPoster is a Chrome extension for importing user-provided Markdown drafts into X Articles. The extension runs
-        in the browser and is designed to help users preview, validate, and publish structured article content from a
-        side panel.
-      </p>
-
-      <h2>Data xPoster Handles</h2>
-      <p>xPoster may handle the following data when the user chooses to use the extension:</p>
-      <ul>
-        <li>User-provided Markdown drafts, including text, links, tables, tweet URLs, code blocks, and image references.</li>
-        <li>The active X or Twitter tab URL, page title, article route, editor readiness, and article identifier needed to confirm the import target.</li>
-        <li>Local folder handles selected by the user for resolving relative image paths in Markdown drafts.</li>
-        <li>Remote image URLs included by the user in Markdown drafts, when the user grants optional access to those image origins for import.</li>
-        <li>Import readiness checks and saved run records generated locally in the side panel, such as block counts, readiness checks, and import results.</li>
-      </ul>
-
-      <h2>How Data Is Used</h2>
-      <p>
-        xPoster uses this data only to provide its single purpose: importing Markdown drafts into the active X Article
-        editor and verifying the publishing workflow.
-      </p>
-      <p>
-        The extension parses Markdown locally, prepares images and tables locally, communicates with the active X
-        Article tab, and uses X page APIs only for user-requested article actions such as setting article title or cover
-        media. xPoster does not operate a backend service and does not send user content to any xPoster-owned server.
-      </p>
-      <p>
-        xPoster's use of user data complies with the Chrome Web Store User Data Policy, including the Limited Use
-        requirements. xPoster uses user data only to provide or improve its single purpose, does not transfer user data
-        except as necessary for the user-requested publishing workflow, does not use user data for advertising, and does
-        not allow humans to read user data.
-      </p>
-
-      <h2>Storage</h2>
-      <p>xPoster may store the following data locally in the user's browser:</p>
-      <ul>
-        <li>The current side panel draft in Chrome extension storage.</li>
-        <li>Live verification checklist state in Chrome extension storage.</li>
-        <li>A user-selected local image folder handle in IndexedDB, when the user chooses a folder for relative images.</li>
-      </ul>
-      <p>This local data stays on the user's device unless the user independently publishes content through X.</p>
-
-      <h2>Network Requests</h2>
-      <p>xPoster makes network requests only as needed for its publishing workflow:</p>
-      <ul>
-        <li>Requests to x.com, twitter.com, and related X media endpoints are used to interact with the active X Article editor under the user's logged-in X session.</li>
-        <li>Requests to remote image URLs are made only when those URLs are present in user-provided Markdown content, the user starts the import workflow, and the user grants the optional host permission for those image origins. Remote image requests omit credentials.</li>
-      </ul>
-      <p>xPoster does not use analytics, advertising SDKs, tracking pixels, payment services, or third-party telemetry.</p>
-
-      <h2>Data Sharing</h2>
-      <p>
-        xPoster does not sell, rent, transfer, or share user data with third parties. Data is not used for advertising,
-        creditworthiness, or any purpose unrelated to the extension's publishing workflow.
-      </p>
-      <p>
-        When the user imports or publishes content into X Articles, that content is handled by X according to X's own
-        terms and privacy practices. xPoster does not control X's processing of content after the user sends it to X.
-      </p>
-
-      <h2>Authentication Information</h2>
-      <p>
-        xPoster does not collect, store, or transmit passwords or X authentication tokens to xPoster-owned systems.
-        Browser cookies for X may be included by Chrome in same-site requests to X when the user performs an X Article
-        action, but xPoster does not store those cookies.
-      </p>
-
-      <h2>Remote Code</h2>
-      <p>xPoster does not load or execute remote JavaScript. Extension code is packaged with the submitted Chrome extension.</p>
-
-      <h2>User Control</h2>
-      <p>
-        Users can clear locally stored extension data through Chrome's extension storage controls or by removing the
-        extension. Users can also clear the local image folder setting from the xPoster side panel.
-      </p>
-
-      <h2>Contact</h2>
-      <p>
-        For privacy questions, open an issue at
-        <a href="https://github.com/nevertoday/xposter-privacy/issues">github.com/nevertoday/xposter-privacy/issues</a>.
-      </p>
-    </main>
-  </body>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>xPoster 隐私政策 · xPoster Privacy Policy</title>
+<meta name="description" content="xPoster privacy policy: drafts stay in your browser; the 小小东 member-site account is used for sign-in and membership." />
+<link rel="icon" href="assets/icon-source.svg" />
+<style>
+:root { color-scheme: light; --bg: #fcfcfc; --ink: #111111; --muted: #777777; --line: #e7e7ea; }
+@media (prefers-color-scheme: dark) { :root { color-scheme: dark; --bg: #171612; --ink: #f3f0ea; --muted: #a7a194; --line: #34322b; } }
+body { margin: 0; background: var(--bg); color: var(--ink); font: 15px/1.75 "Avenir Next", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", -apple-system, sans-serif; }
+main { max-width: 760px; margin: 0 auto; padding: 48px 16px 64px; }
+h1 { margin: 0 0 4px; font: 600 28px/1.25 "Noto Serif SC", "Songti SC", Georgia, serif; }
+h2 { margin: 48px 0 8px; padding-bottom: 8px; border-bottom: 1px solid var(--line); font-size: 20px; font-weight: 600; }
+h3 { margin: 28px 0 6px; font-size: 16px; font-weight: 600; }
+p, li { overflow-wrap: anywhere; }
+ul { padding-left: 1.2em; }
+li { margin: 6px 0; }
+a { color: inherit; text-underline-offset: 3px; }
+code { padding: 1px 5px; border: 1px solid var(--line); font: 13px ui-monospace, Menlo, monospace; }
+.meta { color: var(--muted); font-size: 13px; }
+nav { display: flex; gap: 16px; margin-top: 12px; font-size: 13px; }
+</style>
+</head>
+<body>
+<main>
+<h1>xPoster 隐私政策</h1>
+<p class="meta">Privacy Policy · 最后更新 / Last updated: 2026-12-23</p>
+<nav><a href="#zh">中文</a><a href="#en">English</a><a href="./">xPoster</a></nav>
+<section id="zh" lang="zh-CN">
+<h2>中文</h2>
+<p>xPoster 是本地优先的浏览器扩展：草稿、记录和封面都保存在你的浏览器里，xPoster 没有自己的服务器。写入 X 不用小小东账号；AI 工具、AI 封面、备份和提示词同步要用会员站（vip.xiaoxiaodong.ai）账号。</p>
+<h3>它会读取什么</h3>
+<ul>
+<li>你粘贴或导入到侧边栏的 Markdown 文本。</li>
+<li>当你使用可选封面生成功能时，xPoster 会在本地根据草稿整理一段可见且可编辑的封面方向，并读取你选择的可选封面风格。</li>
+<li>剪贴板：只有在你按空页上的「粘贴」时才读，里面的文字和带格式的文字放进编辑器。第一次按时 Chrome 会先问你；拒绝后，「粘贴」只提示快捷键。不会在后台读取。</li>
+<li>当前 X/Twitter 标签页 URL 和页面状态。</li>
+<li>你打开的 X 标签页里，X 自己加载的帖子、图片和视频地址、各项数字和公开的账号资料，给 X 工具、存帖子和下载用。精简的一份（最多 3000 条帖子、1500 个账号）只留在那个标签页里，关掉或刷新就没了。读取时不发送任何请求；除非你对它们使用 AI 工具，否则不会发给会员站。</li>
+<li>你要替换的、或拿回侧边栏来改的 X 文章：标题和正文。替换之前，原文会先存进这台电脑的历史。</li>
+<li>只有在你选择本地文件夹后，才读取本地图片文件。</li>
+<li>只有在 Chrome 授权图片网站后，才读取网页图片文件。</li>
+<li>只有在你右键选中的文字、点「存到长文发布 · 素材」时，才读取这段文字和所在网页的标题、地址。xPoster 不读网页本身，选中的文字由 Chrome 随这次点击交给它。</li>
+</ul>
+<h3>它会保存什么</h3>
+<ul>
+<li>草稿文本会保存在 Chrome 扩展本地存储中，方便你重新打开侧边栏时恢复。</li>
+<li>在 X 上点帖子下面的「存」存下的帖子（「素材」）：帖子地址、作者的名字和 @账号、帖子文字、发布时间、喜欢数和浏览数、你存它的时间，以及你加的标签和备注。不点就不存。</li>
+<li>在任意网页选中文字后，用右键菜单「存到长文发布 · 素材」存下的网页摘录（同在「素材」里）：选中的文字（最多 5000 字）、网页标题和地址、网站名、你存它的时间，以及你加的标签和备注。只存你选中的文字，不存网页的其他内容；不点这一项就不存。</li>
+<li>如果你在设置中填写了图像 API key 列表、API Base URL、启用条目、key 测试状态和封面提示词配置，它们会保存在本地扩展存储中。</li>
+<li>如果你选择了本地图片文件夹，会保存对应的文件夹授权句柄。</li>
+<li>检查和导入记录会显示在侧边栏中。</li>
+<li>你的提示词（「提示词」页）：名称、内容、用途、标签、置顶、使用次数，以及你给图片提示词加的示例图（示例图只存在这个浏览器里）。</li>
+<li>你做的或选用的封面，存在这个浏览器里：最多 60 张或 64 MB，超出时先删最旧的、没用过的。</li>
+<li>账号会话：会员站签发的可撤销访问令牌及其到期时间、账号标识（用户 ID、邮箱、昵称、头像地址），以及最近一次会员状态（套餐和到期时间）。xPoster 不保存密码，也不保存任何支付信息。</li>
+<li>会员站签发的会员凭证（带数字签名），断网时会员最多还能用 3 天。</li>
+</ul>
+<h3>账号、会员和支付</h3>
+<ul>
+<li>登录有两种方式：在会员站自己的页面登录（Google 或邮箱；xPoster 只收到授权码，再换成访问令牌）；或在侧边栏输入邮箱和密码，邮箱和密码只通过 HTTPS 发送到 vip.xiaoxiaodong.ai 做一次登录或注册。</li>
+<li>登录后，xPoster 会向会员站查询账号标识和会员状态（xPoster 会员、7 天体验或小小东 VIP；套餐和到期时间）。</li>
+<li>开通或续费会员时，xPoster 只向会员站提交所选套餐、支付方式和页面显示的金额，由会员站创建订单。微信支付二维码在侧边栏本地生成；支付宝和银行卡付款会在新标签页打开支付机构（支付宝、Waffo）的收银台，付款信息只在那里填写。之后 xPoster 向会员站查询订单状态。</li>
+<li>你输入的兑换码会发送到会员站，用于增加会员天数。</li>
+<li>提意见：你在「提意见」里点发送时，xPoster 把你写的文字、你自己加的截图（最多 3 张，先在这台电脑上缩小）、插件版本和界面语言发给会员站；没点「不带网址」时还带上当前网页的域名（只有域名，不带完整网址和页面内容），从出错提示的「告诉我们」点进来时带上那句错误。只用于处理和回复你的意见；被采纳时给你的账号加会员天数，并用邮件告诉你。</li>
+<li>在小小东会员站的图片上选「⋯ › 加到 xPoster」时，那个页面把风格的名称、提示词、风格链接和一张小示例图交给同一个浏览器里的 xPoster，存成你的一条图片提示词。这一步不向任何地方发送数据；用它生成封面和其他提示词一样，花积分或走你自己的图像 API。只有 vip.xiaoxiaodong.ai 上的页面能把提示词交给 xPoster。</li>
+<li>备份到 Google Drive 默认关闭，在「设置 › 备份」里连接后才开始。授权在 Google 自己的页面上完成，只允许读写你 Drive 里的隐藏应用目录（看不到你的其他文件）。会员站为你的账号加密保存这份 Google 授权；用同一账号登录的其他小小东插件共用这一个连接，断开时会一起断开。备份里有你的设置（不含任何 API 密钥和登录凭证）、提示词（不含示例图）、草稿和存下的素材（帖子和网页摘录），经会员站存进你的 Drive，每台电脑每天一份、各留最近 7 天。会员可以备份；连上的账号都能查看和恢复自己的备份。恢复前，这台电脑原来的内容会先存一份在本机，可以撤销。</li>
+<li>提示词同步默认关闭，在「设置 › 提示词」里打开。打开后，你自己的提示词（名称、内容、用途、标签、置顶、使用次数、变量上次填的值）、你对内置提示词的改动（置顶、隐藏、使用次数）和最近 30 天删除过哪些提示词，会保存在你的会员站账号里，登录同一账号的每台电脑上都一样。示例图不上传。会员可以保存；登录的账号都能读回自己的那份。关掉同步就不再上传；需要删除已保存的那份，请联系我们。</li>
+<li>写入 X 免费，也不计数。查询会员状态时，xPoster 会同时发送你的时区偏移；你写的内容不会发送。</li>
+<li>订单、支付和账号由小小东会员站和支付机构处理，适用它们各自的隐私政策（<a href="https://vip.xiaoxiaodong.ai/privacy" rel="noopener">会员站隐私政策</a>）。</li>
+<li>用小小东积分付费时（所有登录用户都能用，也都可以改用自己的 API）：封面的提示词（风格、标题和主题）和工具要处理的文字会通过 HTTPS 发送到 vip.xiaoxiaodong.ai，由会员站自己的 AI 服务处理并按次扣积分（失败自动退回）。这样做出的封面由会员站像它的其他生成图一样保存，xPoster 取回后保存在这台电脑上。用自己的 API 时不经过会员站。</li>
+<li>图片、记录、用自己的 API 做的封面和图像 API key 从不发送给会员站（你在「提意见」里自己加的截图除外）。提示词只在你打开提示词同步后发送；草稿只在你连接了 Google Drive 备份后，随备份经会员站转存到你自己的 Drive，会员站不留存备份内容。</li>
+</ul>
+<h3>它不会做什么</h3>
+<ul>
+<li>不发送分析统计。</li>
+<li>不把草稿、图片或记录存到任何 xPoster 或会员站服务器（Google Drive 备份经会员站转存，存在你自己的 Drive 里）。</li>
+<li>除非你点击可选的封面生成按钮，否则不会把本地整理的封面方向、所选可选风格和固定图片生成指令发送给已配置的图像 API；草稿其余内容不会发送。</li>
+<li>不出售用户数据，也不用于广告。</li>
+<li>不点击 X 的发布按钮。</li>
+</ul>
+<h3>它会在 X 上改动什么</h3>
+<ul>
+<li>你按写入时，它用你已登录的 X 页面，把标题、正文、图片和封面填进你选的那篇 X 文章。</li>
+<li>「清理帖子」会删除你在自己主页上勾选的帖子、回复和转帖，要你确认后才删，删了不能恢复。除此之外不会删除任何内容。</li>
+</ul>
+<h3>Eagle</h3>
+<ul>
+<li>打开「存到 Eagle」并允许访问 <code>localhost</code> 后，存帖子的图片和视频时，会把文件地址、文件名、帖子地址和帖子文字交给这台电脑上的 Eagle，由 Eagle 自己下载。默认关闭。</li>
+</ul>
+<h3>权限说明</h3>
+<ul>
+<li><code>storage</code>：在这个浏览器里保存草稿、本地设置和账号会话。</li>
+<li><code>unlimitedStorage</code>：封面、素材和历史可以在这台电脑上存过 Chrome 平常的 10 MB，长文章或几张封面不会让保存失败。</li>
+<li><code>identity</code>：打开会员站的登录窗口，并接收登录结果。</li>
+<li><code>sidePanel</code>：显示发布控制台。</li>
+<li><code>tabs</code>：找到并检查当前 X Article 标签页。</li>
+<li><code>scripting</code>：在已经打开的 X/Twitter 页面补载导入器，无需刷新草稿。</li>
+<li><code>clipboardRead</code>（可选，第一次按「粘贴」时才问）：你按空页上的「粘贴」时读取剪贴板。</li>
+<li><code>contextMenus</code>：在选中文字的右键菜单里加「存到长文发布 · 素材」，把选中的文字连同网页标题和地址存进素材。它不授予访问任何网站的权限。</li>
+<li><code>activeTab</code>：点「存到长文发布 · 素材」时，从那个网页里选中文字的地方再读一次选中的文字，保留分段。不读网页上的其他内容，也不读别的网页。</li>
+<li><code>https://x.com/*</code> 和 <code>https://twitter.com/*</code>：在 X/Twitter 页面上运行导入器。</li>
+<li>可选域名权限：都在用到时才问，每次只问那一个域名。包括 Markdown 引用的图片网站，以及你在「设置 › AI 服务」里加的 AI API 域名（OpenAI、Gemini、DeepSeek 或任何 OpenAI 兼容地址，包括 localhost 这样在这台电脑上的地址），以及给 Eagle 用的 <code>localhost</code>。</li>
+</ul>
+<h3>联系作者</h3>
+<p>可以通过作者 X 主页联系：<a href="https://x.com/xiaoxiaodong" rel="noopener">@xiaoxiaodong</a>。</p>
+</section>
+<section id="en" lang="en">
+<h2>English</h2>
+<p>xPoster is a local-first browser extension. Your drafts, records and covers stay in this browser; xPoster has no server of its own. Writing to X needs no 小小东 account; AI tools, covers made with AI, backup and prompt sync use a member-site account (vip.xiaoxiaodong.ai).</p>
+<h3>What It Reads</h3>
+<ul>
+<li>Markdown text you paste or load in the side panel.</li>
+<li>The visible cover direction prepared locally from your draft (and editable by you), plus any optional cover style you selected, only when you use the optional cover generator.</li>
+<li>The clipboard, only when you press Paste on the empty page: its text and formatted text go into the editor. The first press asks Chrome for this; if you refuse, Paste only reminds you of the keyboard shortcut. It is never read in the background.</li>
+<li>The active X/Twitter tab URL and page state.</li>
+<li>The posts, media addresses, counts and public account details that X itself loads in an X tab you have open, for the X tools, saving posts and downloads. A compact copy (at most 3,000 posts and 1,500 accounts) stays in that tab and goes when the tab is closed or reloaded. Reading them sends no request, and they are not sent to the member site unless you run an AI tool on them.</li>
+<li>The X article you replace, or bring into the panel: its title and text. Before an article is replaced, its text is saved to History on this computer.</li>
+<li>Local image files only after you choose a local folder.</li>
+<li>Remote image files only after Chrome grants host permission for that image website.</li>
+<li>Words you select on a web page, with that page's title and address, only when you right-click them and choose Save to xPoster materials. xPoster does not read the page itself: Chrome hands over the selected words with that click.</li>
+</ul>
+<h3>What It Stores</h3>
+<ul>
+<li>Draft text in Chrome extension local storage, so reopening the side panel can restore your draft.</li>
+<li>Your image API keys, API base URLs, active-key choice, key test status, and cover prompt profiles, if you fill them in Settings.</li>
+<li>Local image folder handles, if you choose a folder.</li>
+<li>Import/check evidence records shown inside the side panel.</li>
+<li>Your prompts (Prompts tab): their names, words, uses, tags and pins, how often you used them, and the example pictures you add to image prompts (example pictures stay in this browser only).</li>
+<li>Posts you save with 「存」 under a post on X (the 素材 tab): the post's address, its author's name and @handle, its words, when it was posted, its likes and views, when you saved it, and the tags and note you add. Nothing is saved until you click it.</li>
+<li>Words you save from any web page with the right-click menu's Save to xPoster materials (web clips, in the same 素材 tab): the selected words (up to 5,000 characters), the page's title and address, its site name, when you saved it, and the tags and note you add. Only the words you selected are saved, never the rest of the page, and only when you choose that menu item.</li>
+<li>The covers you make or choose, in this browser: up to 60, or 64 MB; past that the oldest unused ones go first.</li>
+<li>Your account session: a revocable access token issued by the member site and its expiry, your account id, email, display name and avatar address, and the last membership status (plan and end date). xPoster never stores your password or any payment details.</li>
+<li>The member site's signed membership token, which lets a member keep working offline for up to 3 days.</li>
+</ul>
+<h3>Account, Membership and Payment</h3>
+<ul>
+<li>Sign-in happens either on the member site's own page (Google or email; xPoster only receives an authorization code and exchanges it for an access token), or in the side panel with email and password, which are sent once over HTTPS to vip.xiaoxiaodong.ai to sign in or create the account.</li>
+<li>After sign-in, xPoster asks the member site for your account id and membership status (xPoster membership, the 7-day trial, or 小小东 VIP; plan and end date).</li>
+<li>To buy or renew a membership, xPoster sends the member site only the chosen plan, payment method and the displayed amount; the member site creates the order. WeChat Pay QR codes are drawn locally in the side panel; Alipay and card payments open the payment provider's checkout (Alipay, Waffo) in a new tab, and payment details are entered only there. xPoster then asks the member site for the order status.</li>
+<li>Redemption codes you type are sent to the member site to add membership days.</li>
+<li>Feedback: when you press Send in Feedback, xPoster sends the member site the words you wrote, the screenshots you added yourself (up to 3, made smaller on this computer first), the extension version and the panel language; unless you choose Leave out the site, also the current page's domain (only the domain, never the full address or the page's contents), and, when you came from Tell us on an error, that error message. It is used only to handle and answer your message; if we use it, member days are added to your account and you are told by email.</li>
+<li>When you choose ⋯ › Add to xPoster on an image in the 小小东 member site, that page hands the style's name, its prompt, a link to it and a small example picture to xPoster in the same browser, which keeps them as one of your image prompts. Nothing is sent anywhere for this; covers made with it are made like any other, with credits or your own image API. Only pages on vip.xiaoxiaodong.ai can hand prompts to xPoster.</li>
+<li>Backup to Google Drive is off until you connect it (Settings › Backup). You authorize on Google's own page, for the hidden app folder of your Drive only (xPoster cannot see your other files). The member site keeps the Google authorization, encrypted, for your account; the other 小小东 extensions you sign in to with the same account share that one connection, and disconnecting stops it for all of them. A backup holds your settings (never API keys or tokens), your prompts (not their example pictures), your drafts and what you saved to 素材 (posts and web clips); xPoster sends it through the member site to your Drive, which keeps one per day for each computer, each computer's last 7 days. Members can back up; anyone connected can list and restore their own backups. Before a restore, what was on this computer is kept here so the restore can be undone.</li>
+<li>Prompt sync is off until you turn it on (Settings › Prompts). When it is on, your own prompts (names, words, uses, tags, pins, use counts, the values you last filled in for their variables), your changes to the built-in prompts (pinned, hidden, use counts) and the record of prompts you deleted in the last 30 days are saved in your member-site account, so they are the same on every computer you sign in on. Example pictures are not uploaded. Members can save; any signed-in account can read its own copy back. Turning sync off stops it; to remove the saved copy, contact us.</li>
+<li>Writing to X is free and not counted. When it checks your membership, xPoster also sends the member site your time zone offset; nothing about what you write is sent.</li>
+<li>Orders, payments and accounts are handled by the 小小东 member site and the payment providers under their own privacy policies (<a href="https://vip.xiaoxiaodong.ai/privacy" rel="noopener">member site privacy policy</a>).</li>
+<li>Paying with 小小东 credits (the member site's wallet) (anyone signed in, who may use their own API instead): the cover's prompt (its style, title and theme) and the text a tool works on are sent over HTTPS to vip.xiaoxiaodong.ai, which runs them on its own AI services and charges the diamonds (refunded when a request fails). A cover made this way is kept by the member site like its other generated pictures; xPoster fetches it and keeps it on this computer. With your own API nothing goes through the member site.</li>
+<li>Images, records, covers you made with your own API, and image API keys are never sent to the member site (except screenshots you add to Feedback yourself). Prompts are sent only when you turn on prompt sync; drafts only when you connect Google Drive backup, passed through the member site into your own Drive with the backup, and the member site does not keep the backup's contents.</li>
+</ul>
+<h3>What It Does Not Do</h3>
+<ul>
+<li>It does not send analytics.</li>
+<li>It does not store drafts, images or records on any xPoster or member-site server (a Google Drive backup passes through the member site into your own Drive).</li>
+<li>It does not send the locally prepared cover direction, selected optional style, or fixed image-generation instructions to a configured image API unless you click the optional cover generation button. It does not send the rest of the draft.</li>
+<li>It does not sell user data or use it for advertising.</li>
+<li>It does not click X's Publish button.</li>
+</ul>
+<h3>What It Changes on X</h3>
+<ul>
+<li>When you press Write, it fills in the X Article you chose: title, text, pictures and cover, using your signed-in X page.</li>
+<li>Clean up posts deletes the posts, replies and reposts you ticked on your own profile, after you confirm. They cannot be restored. Nothing is deleted otherwise.</li>
+</ul>
+<h3>Eagle</h3>
+<ul>
+<li>If you turn on Save to Eagle and allow access to <code>localhost</code>, saving a post's media hands the Eagle app on this computer the media addresses, file names, the post's address and its words. Eagle downloads the files itself. It is off by default.</li>
+</ul>
+<h3>Permissions</h3>
+<ul>
+<li><code>storage</code>: save drafts, local settings and the account session in this browser.</li>
+<li><code>unlimitedStorage</code>: keep covers, saved materials and History on this computer past Chrome's usual 10 MB, so a long article or a few covers do not stop a save.</li>
+<li><code>identity</code>: open the member site's sign-in window and receive the sign-in result.</li>
+<li><code>sidePanel</code>: show the publishing console.</li>
+<li><code>tabs</code>: find and check the active X Article tab.</li>
+<li><code>scripting</code>: reconnect the importer on an already-open X/Twitter page without refreshing the draft.</li>
+<li><code>clipboardRead</code> (optional, asked on the first press of Paste): read the clipboard when you press Paste on the empty page.</li>
+<li><code>contextMenus</code>: add Save to xPoster materials to the right-click menu for selected text, which saves the selected words with the page's title and address to 素材. It grants no access to any website.</li>
+<li><code>activeTab</code>: when you choose Save to xPoster materials, read the selected words once more from that page, in the frame where they were selected, so their line breaks are kept. Nothing else on the page is read, and no other page.</li>
+<li><code>https://x.com/*</code> and <code>https://twitter.com/*</code>: run the importer on X/Twitter pages.</li>
+<li>Optional host permissions, each asked for only when you use it and only for that host: the image hosts your Markdown points to, and the AI API hosts you add in Settings › AI services (OpenAI, Gemini, DeepSeek or any OpenAI-compatible address, one on this computer such as localhost included), and <code>localhost</code> for Eagle.</li>
+</ul>
+<h3>Contact</h3>
+<p>Contact the author on X: <a href="https://x.com/xiaoxiaodong" rel="noopener">@xiaoxiaodong</a>.</p>
+</section>
+</main>
+</body>
 </html>
