@@ -35,8 +35,8 @@ nav { display: flex; gap: 16px; margin-top: 12px; font-size: 13px; }
 <ul>
 <li>你粘贴或导入到侧边栏的 Markdown 文本。</li>
 <li>当你使用可选封面生成功能时，xPoster 会在本地根据草稿整理一段可见且可编辑的封面方向，并读取你选择的可选封面风格。</li>
-<li>剪贴板：只有在你按空页上的「粘贴」时才读，里面的文字和带格式的文字放进编辑器。第一次按时 Chrome 会先问你；拒绝后，「粘贴」只提示快捷键。不会在后台读取。</li>
-<li>当前 X/Twitter 标签页 URL 和页面状态。</li>
+<li>剪贴板：只在你粘贴时读，不会在后台读取。你按空页上的「粘贴」时，里面的文字和带格式的文字放进编辑器；第一次按时 Chrome 会先问你，拒绝后，「粘贴」只提示快捷键。你在侧边栏里按 ⌘V / Ctrl+V 时，读取你粘贴的文字、图片或 Markdown 文件。你在 X 的文章编辑器里按 ⌘V / Ctrl+V 时，xPoster 也会读取粘贴的文字，看它是不是 Markdown：是 Markdown、而且这篇文章的正文还是空的，就直接写进这篇文章，不用再按「写入」；其他情况由 X 自己粘贴，xPoster 不保存也不发送读到的文字。</li>
+<li>标签页的网址：当前 X/Twitter 标签页的网址和页面状态；正在用的那个 X 标签页的网址会记在这个浏览器里，方便接着写。浏览器里其他标签页的网址有变化时，xPoster 也会看到，只用来判断是不是 X、文章页有没有离开，以及要不要显示右键菜单；X 以外的这些网址不保存，也不发送。只有你自己存网页摘录时，才保存那个网页的地址；你发送意见时，才带上当前网页的域名（可以选不带）。</li>
 <li>你打开的 X 标签页里，X 自己加载的帖子、图片和视频地址、各项数字和公开的账号资料，给 X 工具、存帖子和下载用。精简的一份（最多 3000 条帖子、1500 个账号）只留在那个标签页里，关掉或刷新就没了。读取时不发送任何请求；除非你对它们使用 AI 工具，否则不会发给会员站。</li>
 <li>你要替换的、或拿回侧边栏来改的 X 文章：标题和正文。替换之前，原文会先存进这台电脑的历史。</li>
 <li>只有在你选择本地文件夹后，才读取本地图片文件。</li>
@@ -51,7 +51,7 @@ nav { display: flex; gap: 16px; margin-top: 12px; font-size: 13px; }
 <li>如果你在设置中填写了图像 API key 列表、API Base URL、启用条目、key 测试状态和封面提示词配置，它们会保存在本地扩展存储中。</li>
 <li>如果你选择了本地图片文件夹，会保存对应的文件夹授权句柄。</li>
 <li>你粘贴或拖进草稿的图片、跟着 Markdown 一起拖进来的图片，以及你裁好放进草稿的图片，存在这个浏览器里（每张最多 16 MB）。只要草稿、待写入的草稿或历史里还有一处用到它，就会留着。都不再用到、而且存了超过 24 小时的，会在你下次打开侧边栏约 15 秒后删掉。这些图片不会进 Google Drive 备份。</li>
-<li>检查和导入记录会显示在侧边栏中。</li>
+<li>历史：你从侧边栏写进 X 的文章（没写成的也算）、替换 X 文章之前存下的原文，和还没写进 X 的草稿，都把全文连同标题、时间、结果、来源文件名和 X 文章链接存在这个浏览器里，显示在侧边栏的历史中。写入记录和替换前的原文合计最多 200 篇，超出时先删最旧的；自动留下的草稿只留最近 5 篇；你自己「存起来」的草稿一直留着，直到你删掉。</li>
 <li>你的提示词（「提示词」页）：名称、内容、用途、标签、置顶、使用次数，以及你给图片提示词加的示例图（示例图只存在这个浏览器里）。</li>
 <li>你做的或选用的封面，存在这个浏览器里：最多 60 张或 64 MB，超出时先删最旧的、没用过的。</li>
 <li>账号会话：会员站签发的可撤销访问令牌及其到期时间、账号标识（用户 ID、邮箱、昵称、头像地址），以及最近一次会员状态（套餐和到期时间）。xPoster 不保存密码，也不保存任何支付信息。</li>
@@ -65,11 +65,11 @@ nav { display: flex; gap: 16px; margin-top: 12px; font-size: 13px; }
 <li>你输入的兑换码会发送到会员站，用于增加会员天数。</li>
 <li>提意见：你在「提意见」里点发送时，xPoster 把你写的文字、你自己加的截图（最多 3 张，先在这台电脑上缩小）、插件版本和界面语言发给会员站；没点「不带网址」时还带上当前网页的域名（只有域名，不带完整网址和页面内容），从出错提示的「告诉我们」点进来时带上那句错误。只用于处理和回复你的意见；被采纳时给你的账号加会员天数，并用邮件告诉你。</li>
 <li>在小小东会员站的图片上选「⋯ › 加到 xPoster」时，那个页面把风格的名称、提示词、风格链接和一张小示例图交给同一个浏览器里的 xPoster，存成你的一条图片提示词。这一步不向任何地方发送数据；用它生成封面和其他提示词一样，花积分或走你自己的图像 API。只有 vip.xiaoxiaodong.ai 上的页面能把提示词交给 xPoster。</li>
-<li>备份到 Google Drive 默认关闭，在「设置 › 备份」里连接后才开始。授权在 Google 自己的页面上完成，只允许读写你 Drive 里的隐藏应用目录（看不到你的其他文件）。会员站为你的账号加密保存这份 Google 授权；用同一账号登录的其他小小东插件共用这一个连接，断开时会一起断开。备份里有你的设置（不含任何 API 密钥和登录凭证）、提示词（不含示例图）、草稿和存下的素材（帖子和网页摘录），经会员站存进你的 Drive，每台电脑每天一份、各留最近 7 天。会员可以备份；连上的账号都能查看和恢复自己的备份。恢复前，这台电脑原来的内容会先存一份在本机，可以撤销。</li>
+<li>备份到 Google Drive 默认关闭，在「设置 › 备份」里连接后才开始。授权在 Google 自己的页面上完成，只允许读写你 Drive 里的隐藏应用目录（看不到你的其他文件）。会员站为你的账号加密保存这份 Google 授权，还会保存你的 Google 账号标识和邮箱、连接的时间，以及最近一次备份的时间、大小和来自哪台电脑（系统名、浏览器名和一个随机编号，例如「macOS · Chrome」，不是你给电脑起的名字）。用同一账号登录的其他小小东插件共用这一个连接，断开时会一起断开。断开时，会员站会请 Google 收回授权，并删除上面保存的这些信息；如果你是在 Google 账号里收回授权的，会员站在下次用到这个连接、发现授权失效时删除。已经存进你 Drive 的备份文件不会因为断开而删除，仍在你自己的 Drive 里。备份里有你的设置（不含任何 API 密钥和登录凭证）、提示词（不含示例图）、草稿和存下的素材（帖子和网页摘录），经会员站存进你的 Drive，每台电脑每天一份：最近备份过的 5 台电脑各留最近 7 份，更早的电脑只留最后一份，超过 20 台的会删掉。会员可以备份；连上的账号都能查看和恢复自己的备份。恢复前，这台电脑原来的内容会先存一份在本机，可以撤销。</li>
 <li>提示词同步默认关闭，在「设置 › 提示词」里打开。打开后，你自己的提示词（名称、内容、用途、标签、置顶、使用次数、变量上次填的值）、你对内置提示词的改动（置顶、隐藏、使用次数）和最近 30 天删除过哪些提示词，会保存在你的会员站账号里，登录同一账号的每台电脑上都一样。示例图不上传。会员可以保存；登录的账号都能读回自己的那份。关掉同步就不再上传；需要删除已保存的那份，请联系我们。</li>
 <li>写入 X 免费，也不计数。查询会员状态时，xPoster 会同时发送你的时区偏移；你写的内容不会发送。</li>
 <li>订单、支付和账号由小小东会员站和支付机构处理，适用它们各自的隐私政策（<a href="https://vip.xiaoxiaodong.ai/privacy" rel="noopener">会员站隐私政策</a>）。</li>
-<li>用小小东积分付费时（所有登录用户都能用，也都可以改用自己的 API）：封面的提示词（风格、标题和主题）和工具要处理的文字会通过 HTTPS 发送到 vip.xiaoxiaodong.ai，由会员站自己的 AI 服务处理并按次扣积分（失败自动退回）。文字工具的处理结果，会员站最多保留 24 小时，之后删除。这样做出的封面由会员站像它的其他生成图一样保存，xPoster 取回后保存在这台电脑上。用自己的 API 时不经过会员站：你使用 AI 工具或生成封面时，封面的提示词，或工具要处理的文字（你的草稿、X 上的帖子或存下的素材），会和处理要求一起，直接发给你在设置里填的那个 AI 服务，由它按自己的规则处理。</li>
+<li>用小小东积分付费时（所有登录用户都能用，也都可以改用自己的 API）：封面的提示词（风格、标题和主题）和工具要处理的文字会通过 HTTPS 发送到 vip.xiaoxiaodong.ai，会员站再把它们转发给它所配置的外部 AI 模型服务商处理，并按次扣积分（失败自动退回）；服务商会按自己的规则处理收到的内容。文字工具的处理结果，会员站最多保留 24 小时，之后删除。这样做出的封面由会员站像它的其他生成图一样保存，xPoster 取回后保存在这台电脑上。用自己的 API 时不经过会员站：你使用 AI 工具或生成封面时，封面的提示词，或工具要处理的文字（你的草稿、X 上的帖子或存下的素材），会和处理要求一起，直接发给你在设置里填的那个 AI 服务，由它按自己的规则处理。</li>
 <li>图片、记录、用自己的 API 做的封面和图像 API key 从不发送给会员站（你在「提意见」里自己加的截图除外）。提示词只在你打开提示词同步后发送；草稿只在你连接了 Google Drive 备份后，随备份经会员站转存到你自己的 Drive，会员站不留存备份内容。</li>
 </ul>
 <h3>它不会做什么</h3>
@@ -83,6 +83,7 @@ nav { display: flex; gap: 16px; margin-top: 12px; font-size: 13px; }
 <h3>它会在 X 上改动什么</h3>
 <ul>
 <li>你按写入时，它用你已登录的 X 页面，把标题、正文、图片和封面填进你选的那篇 X 文章。</li>
+<li>你在 X 上一篇正文还是空的文章里粘贴 Markdown 时，它会直接把标题、正文和图片写进这篇文章，不经过侧边栏的「写入」；文章已经有标题时，保留原来的标题。正文已经有内容时，它不插手，由 X 自己粘贴。</li>
 <li>「清理帖子」会删除你在自己主页上勾选的帖子、回复和转帖，要你确认后才删，删了不能恢复。除此之外不会删除任何内容。</li>
 </ul>
 <h3>Eagle</h3>
@@ -95,7 +96,7 @@ nav { display: flex; gap: 16px; margin-top: 12px; font-size: 13px; }
 <li><code>unlimitedStorage</code>：封面、素材和历史可以在这台电脑上存过 Chrome 平常的 10 MB，长文章或几张封面不会让保存失败。</li>
 <li><code>identity</code>：打开会员站的登录窗口，并接收登录结果。</li>
 <li><code>sidePanel</code>：显示发布控制台。</li>
-<li><code>tabs</code>：找到并检查当前 X Article 标签页。</li>
+<li><code>tabs</code>：找到并检查当前 X Article 标签页。有了这个权限，xPoster 会看到任何标签页的网址变化，用来判断是不是 X、要不要显示右键菜单，以及在你提意见时取当前网页的域名。它不保存你的浏览记录。</li>
 <li><code>scripting</code>：在已经打开的 X/Twitter 页面补载导入器，无需刷新草稿。</li>
 <li><code>clipboardRead</code>（可选，第一次按「粘贴」时才问）：你按空页上的「粘贴」时读取剪贴板。</li>
 <li><code>contextMenus</code>：在选中文字的右键菜单里加「存到长文发布 · 素材」，把选中的文字连同网页标题和地址存进素材。它不授予访问任何网站的权限。</li>
@@ -113,8 +114,8 @@ nav { display: flex; gap: 16px; margin-top: 12px; font-size: 13px; }
 <ul>
 <li>Markdown text you paste or load in the side panel.</li>
 <li>The visible cover direction prepared locally from your draft (and editable by you), plus any optional cover style you selected, only when you use the optional cover generator.</li>
-<li>The clipboard, only when you press Paste on the empty page: its text and formatted text go into the editor. The first press asks Chrome for this; if you refuse, Paste only reminds you of the keyboard shortcut. It is never read in the background.</li>
-<li>The active X/Twitter tab URL and page state.</li>
+<li>The clipboard, only when you paste; it is never read in the background. When you press Paste on the empty page, its text and formatted text go into the editor; the first press asks Chrome for this, and if you refuse, Paste only reminds you of the keyboard shortcut. When you press ⌘V / Ctrl+V in the side panel, xPoster reads the text, pictures or Markdown files you paste. When you press ⌘V / Ctrl+V in X's article editor, xPoster also reads the pasted text to see whether it is Markdown: if it is, and the article's body is still empty, it is written straight into that article without pressing Write; otherwise X pastes it itself, and xPoster neither saves nor sends the text it read.</li>
+<li>Tab addresses: the active X/Twitter tab's address and page state; the address of the X tab in use is kept in this browser so you can carry on writing there. When any other tab's address changes, xPoster sees that too, only to tell whether it is X, whether an article page was left, and whether to show the right-click menu item; these addresses outside X are neither saved nor sent. Only when you save a web clip yourself is that page's address saved, and only when you send Feedback is the current page's domain included (you can leave it out).</li>
 <li>The posts, media addresses, counts and public account details that X itself loads in an X tab you have open, for the X tools, saving posts and downloads. A compact copy (at most 3,000 posts and 1,500 accounts) stays in that tab and goes when the tab is closed or reloaded. Reading them sends no request, and they are not sent to the member site unless you run an AI tool on them.</li>
 <li>The X article you replace, or bring into the panel: its title and text. Before an article is replaced, its text is saved to History on this computer.</li>
 <li>Local image files only after you choose a local folder.</li>
@@ -127,7 +128,7 @@ nav { display: flex; gap: 16px; margin-top: 12px; font-size: 13px; }
 <li>Your image API keys, API base URLs, active-key choice, key test status, and cover prompt profiles, if you fill them in Settings.</li>
 <li>Local image folder handles, if you choose a folder.</li>
 <li>Pictures you paste or drag into a draft, pictures dropped together with a Markdown file, and pictures you crop and put in a draft, kept in this browser (up to 16 MB each). A picture stays as long as the draft, a draft waiting to be written or History still uses it. One that nothing uses any more, and that was saved more than 24 hours ago, is deleted about 15 seconds after you next open the side panel. These pictures are not included in Google Drive backups.</li>
-<li>Import/check evidence records shown inside the side panel.</li>
+<li>History: the articles you write to X from the side panel (writes that failed included), the text of an X article saved before it is replaced, and drafts not yet written to X are each kept in this browser in full, with their title, time, result, source file name and X article link, and shown in the side panel's History. Writes and replaced articles together are kept up to 200, the oldest going first; of the drafts kept automatically, only the latest 5 stay; drafts you save yourself with Save draft stay until you delete them.</li>
 <li>Your prompts (Prompts tab): their names, words, uses, tags and pins, how often you used them, and the example pictures you add to image prompts (example pictures stay in this browser only).</li>
 <li>Posts you save with 「存」 under a post on X (the 素材 tab): the post's address, its author's name and @handle, its words, when it was posted, its likes and views, when you saved it, and the tags and note you add. Nothing is saved until you click it.</li>
 <li>Words you save from any web page with the right-click menu's Save to xPoster materials (web clips, in the same 素材 tab): the selected words (up to 5,000 characters), the page's title and address, its site name, when you saved it, and the tags and note you add. Only the words you selected are saved, never the rest of the page, and only when you choose that menu item.</li>
@@ -143,11 +144,11 @@ nav { display: flex; gap: 16px; margin-top: 12px; font-size: 13px; }
 <li>Redemption codes you type are sent to the member site to add membership days.</li>
 <li>Feedback: when you press Send in Feedback, xPoster sends the member site the words you wrote, the screenshots you added yourself (up to 3, made smaller on this computer first), the extension version and the panel language; unless you choose Leave out the site, also the current page's domain (only the domain, never the full address or the page's contents), and, when you came from Tell us on an error, that error message. It is used only to handle and answer your message; if we use it, member days are added to your account and you are told by email.</li>
 <li>When you choose ⋯ › Add to xPoster on an image in the 小小东 member site, that page hands the style's name, its prompt, a link to it and a small example picture to xPoster in the same browser, which keeps them as one of your image prompts. Nothing is sent anywhere for this; covers made with it are made like any other, with credits or your own image API. Only pages on vip.xiaoxiaodong.ai can hand prompts to xPoster.</li>
-<li>Backup to Google Drive is off until you connect it (Settings › Backup). You authorize on Google's own page, for the hidden app folder of your Drive only (xPoster cannot see your other files). The member site keeps the Google authorization, encrypted, for your account; the other 小小东 extensions you sign in to with the same account share that one connection, and disconnecting stops it for all of them. A backup holds your settings (never API keys or tokens), your prompts (not their example pictures), your drafts and what you saved to 素材 (posts and web clips); xPoster sends it through the member site to your Drive, which keeps one per day for each computer, each computer's last 7 days. Members can back up; anyone connected can list and restore their own backups. Before a restore, what was on this computer is kept here so the restore can be undone.</li>
+<li>Backup to Google Drive is off until you connect it (Settings › Backup). You authorize on Google's own page, for the hidden app folder of your Drive only (xPoster cannot see your other files). The member site keeps the Google authorization, encrypted, for your account. It also keeps your Google account identifier and email, when you connected, and the time, size and source computer of the last backup (the system name, browser name and a random number, such as "macOS · Chrome", not the name you gave the computer). The other 小小东 extensions you sign in to with the same account share that one connection, and disconnecting stops it for all of them. When you disconnect, the member site asks Google to revoke the authorization and deletes the information listed above; if you revoke it in your Google account instead, the member site deletes it the next time it uses the connection and finds the authorization no longer works. Backup files already in your Drive are not deleted by disconnecting; they stay in your own Drive. A backup holds your settings (never API keys or tokens), your prompts (not their example pictures), your drafts and what you saved to 素材 (posts and web clips); xPoster sends it through the member site to your Drive, one per day for each computer: the 5 computers backed up most recently keep their last 7 each, earlier computers keep only their last one, and computers beyond 20 have theirs deleted. Members can back up; anyone connected can list and restore their own backups. Before a restore, what was on this computer is kept here so the restore can be undone.</li>
 <li>Prompt sync is off until you turn it on (Settings › Prompts). When it is on, your own prompts (names, words, uses, tags, pins, use counts, the values you last filled in for their variables), your changes to the built-in prompts (pinned, hidden, use counts) and the record of prompts you deleted in the last 30 days are saved in your member-site account, so they are the same on every computer you sign in on. Example pictures are not uploaded. Members can save; any signed-in account can read its own copy back. Turning sync off stops it; to remove the saved copy, contact us.</li>
 <li>Writing to X is free and not counted. When it checks your membership, xPoster also sends the member site your time zone offset; nothing about what you write is sent.</li>
 <li>Orders, payments and accounts are handled by the 小小东 member site and the payment providers under their own privacy policies (<a href="https://vip.xiaoxiaodong.ai/privacy" rel="noopener">member site privacy policy</a>).</li>
-<li>Paying with 小小东 credits (the member site's wallet) (anyone signed in, who may use their own API instead): the cover's prompt (its style, title and theme) and the text a tool works on are sent over HTTPS to vip.xiaoxiaodong.ai, which runs them on its own AI services and charges the diamonds (refunded when a request fails). The member site keeps a text tool's result for at most 24 hours, then deletes it. A cover made this way is kept by the member site like its other generated pictures; xPoster fetches it and keeps it on this computer. With your own API nothing goes through the member site: when you use an AI tool or generate a cover, the cover's prompt, or the text the tool works on (your draft, posts on X or materials you saved), is sent with its instructions directly to the AI service you entered in Settings, which handles it under its own terms.</li>
+<li>Paying with 小小东 credits (the member site's wallet) (anyone signed in, who may use their own API instead): the cover's prompt (its style, title and theme) and the text a tool works on are sent over HTTPS to vip.xiaoxiaodong.ai, which passes them on to the outside AI model providers it has configured and charges credits for each use (refunded when a request fails); those providers handle what they receive under their own terms. The member site keeps a text tool's result for at most 24 hours, then deletes it. A cover made this way is kept by the member site like its other generated pictures; xPoster fetches it and keeps it on this computer. With your own API nothing goes through the member site: when you use an AI tool or generate a cover, the cover's prompt, or the text the tool works on (your draft, posts on X or materials you saved), is sent with its instructions directly to the AI service you entered in Settings, which handles it under its own terms.</li>
 <li>Images, records, covers you made with your own API, and image API keys are never sent to the member site (except screenshots you add to Feedback yourself). Prompts are sent only when you turn on prompt sync; drafts only when you connect Google Drive backup, passed through the member site into your own Drive with the backup, and the member site does not keep the backup's contents.</li>
 </ul>
 <h3>What It Does Not Do</h3>
@@ -161,6 +162,7 @@ nav { display: flex; gap: 16px; margin-top: 12px; font-size: 13px; }
 <h3>What It Changes on X</h3>
 <ul>
 <li>When you press Write, it fills in the X Article you chose: title, text, pictures and cover, using your signed-in X page.</li>
+<li>When you paste Markdown into an article on X whose body is still empty, it writes the title, text and pictures straight into that article, without the side panel's Write; a title already there is kept. When the body already has something in it, xPoster stays out of it and X pastes as usual.</li>
 <li>Clean up posts deletes the posts, replies and reposts you ticked on your own profile, after you confirm. They cannot be restored. Nothing is deleted otherwise.</li>
 </ul>
 <h3>Eagle</h3>
@@ -173,7 +175,7 @@ nav { display: flex; gap: 16px; margin-top: 12px; font-size: 13px; }
 <li><code>unlimitedStorage</code>: keep covers, saved materials and History on this computer past Chrome's usual 10 MB, so a long article or a few covers do not stop a save.</li>
 <li><code>identity</code>: open the member site's sign-in window and receive the sign-in result.</li>
 <li><code>sidePanel</code>: show the publishing console.</li>
-<li><code>tabs</code>: find and check the active X Article tab.</li>
+<li><code>tabs</code>: find and check the active X Article tab. With this permission xPoster sees address changes in any tab, which it uses to tell whether it is X, whether to show the right-click menu item, and to get the current page's domain when you send Feedback. It does not keep your browsing history.</li>
 <li><code>scripting</code>: reconnect the importer on an already-open X/Twitter page without refreshing the draft.</li>
 <li><code>clipboardRead</code> (optional, asked on the first press of Paste): read the clipboard when you press Paste on the empty page.</li>
 <li><code>contextMenus</code>: add Save to xPoster materials to the right-click menu for selected text, which saves the selected words with the page's title and address to 素材. It grants no access to any website.</li>
