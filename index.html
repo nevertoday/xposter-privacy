@@ -26,11 +26,11 @@ nav { display: flex; gap: 16px; margin-top: 12px; font-size: 13px; }
 <body>
 <main>
 <h1>xPoster 隐私政策</h1>
-<p class="meta">Privacy Policy · 最后更新 / Last updated: 2026-12-23</p>
+<p class="meta">Privacy Policy · 最后更新 / Last updated: 2026-12-24</p>
 <nav><a href="#zh">中文</a><a href="#en">English</a><a href="./">xPoster</a></nav>
 <section id="zh" lang="zh-CN">
 <h2>中文</h2>
-<p>xPoster 是本地优先的浏览器扩展：草稿、记录和封面都保存在你的浏览器里，xPoster 没有自己的服务器。写入 X 不用小小东账号；AI 工具、AI 封面、备份和提示词同步要用会员站（vip.xiaoxiaodong.ai）账号。</p>
+<p>xPoster 是本地优先的浏览器扩展：草稿、记录和封面都保存在你的浏览器里，xPoster 没有自己的服务器。写入 X 不用小小东账号，用自己的 API 跑 AI 工具和封面也不用；用小小东积分、备份、提示词同步和提意见，要用会员站（vip.xiaoxiaodong.ai）账号。</p>
 <h3>它会读取什么</h3>
 <ul>
 <li>你粘贴或导入到侧边栏的 Markdown 文本。</li>
@@ -40,7 +40,7 @@ nav { display: flex; gap: 16px; margin-top: 12px; font-size: 13px; }
 <li>你打开的 X 标签页里，X 自己加载的帖子、图片和视频地址、各项数字和公开的账号资料，给 X 工具、存帖子和下载用。精简的一份（最多 3000 条帖子、1500 个账号）只留在那个标签页里，关掉或刷新就没了。读取时不发送任何请求；除非你对它们使用 AI 工具，否则不会发给会员站。</li>
 <li>你要替换的、或拿回侧边栏来改的 X 文章：标题和正文。替换之前，原文会先存进这台电脑的历史。</li>
 <li>只有在你选择本地文件夹后，才读取本地图片文件。</li>
-<li>只有在 Chrome 授权图片网站后，才读取网页图片文件。</li>
+<li>网页图片文件：草稿里用网址引用的图片，只有在 Chrome 授权图片网站后才读取。你从网页拖进来的图片，那个网站允许时会直接读取，不会先问你；不允许时，要你授权那个网站后才读取。你下载 X 上的图片和视频、生成推文卡片或账号估值图时，会直接从 X 的媒体网站读取用到的文件；打开下载菜单时，也会向它查询文件大小。</li>
 <li>只有在你右键选中的文字、点「存到长文发布 · 素材」时，才读取这段文字和所在网页的标题、地址。xPoster 不读网页本身，选中的文字由 Chrome 随这次点击交给它。</li>
 </ul>
 <h3>它会保存什么</h3>
@@ -50,6 +50,7 @@ nav { display: flex; gap: 16px; margin-top: 12px; font-size: 13px; }
 <li>在任意网页选中文字后，用右键菜单「存到长文发布 · 素材」存下的网页摘录（同在「素材」里）：选中的文字（最多 5000 字）、网页标题和地址、网站名、你存它的时间，以及你加的标签和备注。只存你选中的文字，不存网页的其他内容；不点这一项就不存。</li>
 <li>如果你在设置中填写了图像 API key 列表、API Base URL、启用条目、key 测试状态和封面提示词配置，它们会保存在本地扩展存储中。</li>
 <li>如果你选择了本地图片文件夹，会保存对应的文件夹授权句柄。</li>
+<li>你粘贴或拖进草稿的图片、跟着 Markdown 一起拖进来的图片，以及你裁好放进草稿的图片，存在这个浏览器里（每张最多 16 MB）。只要草稿、待写入的草稿或历史里还有一处用到它，就会留着。都不再用到、而且存了超过 24 小时的，会在你下次打开侧边栏约 15 秒后删掉。这些图片不会进 Google Drive 备份。</li>
 <li>检查和导入记录会显示在侧边栏中。</li>
 <li>你的提示词（「提示词」页）：名称、内容、用途、标签、置顶、使用次数，以及你给图片提示词加的示例图（示例图只存在这个浏览器里）。</li>
 <li>你做的或选用的封面，存在这个浏览器里：最多 60 张或 64 MB，超出时先删最旧的、没用过的。</li>
@@ -68,14 +69,14 @@ nav { display: flex; gap: 16px; margin-top: 12px; font-size: 13px; }
 <li>提示词同步默认关闭，在「设置 › 提示词」里打开。打开后，你自己的提示词（名称、内容、用途、标签、置顶、使用次数、变量上次填的值）、你对内置提示词的改动（置顶、隐藏、使用次数）和最近 30 天删除过哪些提示词，会保存在你的会员站账号里，登录同一账号的每台电脑上都一样。示例图不上传。会员可以保存；登录的账号都能读回自己的那份。关掉同步就不再上传；需要删除已保存的那份，请联系我们。</li>
 <li>写入 X 免费，也不计数。查询会员状态时，xPoster 会同时发送你的时区偏移；你写的内容不会发送。</li>
 <li>订单、支付和账号由小小东会员站和支付机构处理，适用它们各自的隐私政策（<a href="https://vip.xiaoxiaodong.ai/privacy" rel="noopener">会员站隐私政策</a>）。</li>
-<li>用小小东积分付费时（所有登录用户都能用，也都可以改用自己的 API）：封面的提示词（风格、标题和主题）和工具要处理的文字会通过 HTTPS 发送到 vip.xiaoxiaodong.ai，由会员站自己的 AI 服务处理并按次扣积分（失败自动退回）。这样做出的封面由会员站像它的其他生成图一样保存，xPoster 取回后保存在这台电脑上。用自己的 API 时不经过会员站。</li>
+<li>用小小东积分付费时（所有登录用户都能用，也都可以改用自己的 API）：封面的提示词（风格、标题和主题）和工具要处理的文字会通过 HTTPS 发送到 vip.xiaoxiaodong.ai，由会员站自己的 AI 服务处理并按次扣积分（失败自动退回）。文字工具的处理结果，会员站最多保留 24 小时，之后删除。这样做出的封面由会员站像它的其他生成图一样保存，xPoster 取回后保存在这台电脑上。用自己的 API 时不经过会员站：你使用 AI 工具或生成封面时，封面的提示词，或工具要处理的文字（你的草稿、X 上的帖子或存下的素材），会和处理要求一起，直接发给你在设置里填的那个 AI 服务，由它按自己的规则处理。</li>
 <li>图片、记录、用自己的 API 做的封面和图像 API key 从不发送给会员站（你在「提意见」里自己加的截图除外）。提示词只在你打开提示词同步后发送；草稿只在你连接了 Google Drive 备份后，随备份经会员站转存到你自己的 Drive，会员站不留存备份内容。</li>
 </ul>
 <h3>它不会做什么</h3>
 <ul>
 <li>不发送分析统计。</li>
-<li>不把草稿、图片或记录存到任何 xPoster 或会员站服务器（Google Drive 备份经会员站转存，存在你自己的 Drive 里）。</li>
-<li>除非你点击可选的封面生成按钮，否则不会把本地整理的封面方向、所选可选风格和固定图片生成指令发送给已配置的图像 API；草稿其余内容不会发送。</li>
+<li>不把草稿、图片或记录存到任何 xPoster 或会员站服务器（Google Drive 备份经会员站转存，存在你自己的 Drive 里）。图片有两个例外：用小小东积分做的封面，会员站会保存；你在「提意见」里自己加的截图，会发给会员站。</li>
+<li>除非你点击可选的封面生成按钮，否则不会把本地整理的封面方向、所选可选风格和固定图片生成指令发送给已配置的图像 API；生成封面时，草稿其余内容不会发送。AI 文字工具是另一回事：你使用时，它要处理的文字会发出去，见上面「账号、会员和支付」。</li>
 <li>不出售用户数据，也不用于广告。</li>
 <li>不点击 X 的发布按钮。</li>
 </ul>
@@ -107,7 +108,7 @@ nav { display: flex; gap: 16px; margin-top: 12px; font-size: 13px; }
 </section>
 <section id="en" lang="en">
 <h2>English</h2>
-<p>xPoster is a local-first browser extension. Your drafts, records and covers stay in this browser; xPoster has no server of its own. Writing to X needs no 小小东 account; AI tools, covers made with AI, backup and prompt sync use a member-site account (vip.xiaoxiaodong.ai).</p>
+<p>xPoster is a local-first browser extension. Your drafts, records and covers stay in this browser; xPoster has no server of its own. Writing to X needs no 小小东 account, and neither do AI tools and covers run with your own API; 小小东 credits, backup, prompt sync and Feedback use a member-site account (vip.xiaoxiaodong.ai).</p>
 <h3>What It Reads</h3>
 <ul>
 <li>Markdown text you paste or load in the side panel.</li>
@@ -117,7 +118,7 @@ nav { display: flex; gap: 16px; margin-top: 12px; font-size: 13px; }
 <li>The posts, media addresses, counts and public account details that X itself loads in an X tab you have open, for the X tools, saving posts and downloads. A compact copy (at most 3,000 posts and 1,500 accounts) stays in that tab and goes when the tab is closed or reloaded. Reading them sends no request, and they are not sent to the member site unless you run an AI tool on them.</li>
 <li>The X article you replace, or bring into the panel: its title and text. Before an article is replaced, its text is saved to History on this computer.</li>
 <li>Local image files only after you choose a local folder.</li>
-<li>Remote image files only after Chrome grants host permission for that image website.</li>
+<li>Remote image files: pictures your draft points to by address are read only after Chrome grants host permission for that image website. A picture you drag in from a web page is read directly, without asking you first, when that website allows it; when it does not, it is read only after you grant permission for that website. When you download pictures and videos from X, or make a post card or an account value card, the files needed are read directly from X's media servers; opening the download menu also asks them for file sizes.</li>
 <li>Words you select on a web page, with that page's title and address, only when you right-click them and choose Save to xPoster materials. xPoster does not read the page itself: Chrome hands over the selected words with that click.</li>
 </ul>
 <h3>What It Stores</h3>
@@ -125,6 +126,7 @@ nav { display: flex; gap: 16px; margin-top: 12px; font-size: 13px; }
 <li>Draft text in Chrome extension local storage, so reopening the side panel can restore your draft.</li>
 <li>Your image API keys, API base URLs, active-key choice, key test status, and cover prompt profiles, if you fill them in Settings.</li>
 <li>Local image folder handles, if you choose a folder.</li>
+<li>Pictures you paste or drag into a draft, pictures dropped together with a Markdown file, and pictures you crop and put in a draft, kept in this browser (up to 16 MB each). A picture stays as long as the draft, a draft waiting to be written or History still uses it. One that nothing uses any more, and that was saved more than 24 hours ago, is deleted about 15 seconds after you next open the side panel. These pictures are not included in Google Drive backups.</li>
 <li>Import/check evidence records shown inside the side panel.</li>
 <li>Your prompts (Prompts tab): their names, words, uses, tags and pins, how often you used them, and the example pictures you add to image prompts (example pictures stay in this browser only).</li>
 <li>Posts you save with 「存」 under a post on X (the 素材 tab): the post's address, its author's name and @handle, its words, when it was posted, its likes and views, when you saved it, and the tags and note you add. Nothing is saved until you click it.</li>
@@ -145,14 +147,14 @@ nav { display: flex; gap: 16px; margin-top: 12px; font-size: 13px; }
 <li>Prompt sync is off until you turn it on (Settings › Prompts). When it is on, your own prompts (names, words, uses, tags, pins, use counts, the values you last filled in for their variables), your changes to the built-in prompts (pinned, hidden, use counts) and the record of prompts you deleted in the last 30 days are saved in your member-site account, so they are the same on every computer you sign in on. Example pictures are not uploaded. Members can save; any signed-in account can read its own copy back. Turning sync off stops it; to remove the saved copy, contact us.</li>
 <li>Writing to X is free and not counted. When it checks your membership, xPoster also sends the member site your time zone offset; nothing about what you write is sent.</li>
 <li>Orders, payments and accounts are handled by the 小小东 member site and the payment providers under their own privacy policies (<a href="https://vip.xiaoxiaodong.ai/privacy" rel="noopener">member site privacy policy</a>).</li>
-<li>Paying with 小小东 credits (the member site's wallet) (anyone signed in, who may use their own API instead): the cover's prompt (its style, title and theme) and the text a tool works on are sent over HTTPS to vip.xiaoxiaodong.ai, which runs them on its own AI services and charges the diamonds (refunded when a request fails). A cover made this way is kept by the member site like its other generated pictures; xPoster fetches it and keeps it on this computer. With your own API nothing goes through the member site.</li>
+<li>Paying with 小小东 credits (the member site's wallet) (anyone signed in, who may use their own API instead): the cover's prompt (its style, title and theme) and the text a tool works on are sent over HTTPS to vip.xiaoxiaodong.ai, which runs them on its own AI services and charges the diamonds (refunded when a request fails). The member site keeps a text tool's result for at most 24 hours, then deletes it. A cover made this way is kept by the member site like its other generated pictures; xPoster fetches it and keeps it on this computer. With your own API nothing goes through the member site: when you use an AI tool or generate a cover, the cover's prompt, or the text the tool works on (your draft, posts on X or materials you saved), is sent with its instructions directly to the AI service you entered in Settings, which handles it under its own terms.</li>
 <li>Images, records, covers you made with your own API, and image API keys are never sent to the member site (except screenshots you add to Feedback yourself). Prompts are sent only when you turn on prompt sync; drafts only when you connect Google Drive backup, passed through the member site into your own Drive with the backup, and the member site does not keep the backup's contents.</li>
 </ul>
 <h3>What It Does Not Do</h3>
 <ul>
 <li>It does not send analytics.</li>
-<li>It does not store drafts, images or records on any xPoster or member-site server (a Google Drive backup passes through the member site into your own Drive).</li>
-<li>It does not send the locally prepared cover direction, selected optional style, or fixed image-generation instructions to a configured image API unless you click the optional cover generation button. It does not send the rest of the draft.</li>
+<li>It does not store drafts, images or records on any xPoster or member-site server (a Google Drive backup passes through the member site into your own Drive). There are two exceptions for images: covers made with 小小东 credits are kept by the member site, and screenshots you add to Feedback yourself are sent to the member site.</li>
+<li>It does not send the locally prepared cover direction, selected optional style, or fixed image-generation instructions to a configured image API unless you click the optional cover generation button. Generating a cover does not send the rest of the draft. AI text tools are different: when you use one, the text it works on is sent, as described under Account, Membership and Payment.</li>
 <li>It does not sell user data or use it for advertising.</li>
 <li>It does not click X's Publish button.</li>
 </ul>
