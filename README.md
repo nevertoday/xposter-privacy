@@ -1,6 +1,6 @@
 # xPoster Privacy Policy · xPoster 隐私政策
 
-Last updated / 最后更新: 2026-12-24
+Last updated / 最后更新: 2026-12-25
 
 The full policy, in Chinese and English, is one page. That page is the policy; this file only points to it.
 

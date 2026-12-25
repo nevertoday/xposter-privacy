@@ -26,7 +26,7 @@ nav { display: flex; gap: 16px; margin-top: 12px; font-size: 13px; }
 <body>
 <main>
 <h1>xPoster 隐私政策</h1>
-<p class="meta">Privacy Policy · 最后更新 / Last updated: 2026-12-24</p>
+<p class="meta">Privacy Policy · 最后更新 / Last updated: 2026-12-25</p>
 <nav><a href="#zh">中文</a><a href="#en">English</a><a href="./">xPoster</a></nav>
 <section id="zh" lang="zh-CN">
 <h2>中文</h2>
@@ -46,11 +46,12 @@ nav { display: flex; gap: 16px; margin-top: 12px; font-size: 13px; }
 <h3>它会保存什么</h3>
 <ul>
 <li>草稿文本会保存在 Chrome 扩展本地存储中，方便你重新打开侧边栏时恢复。</li>
+<li>换掉、删掉的稿子和素材，以及撤销云端恢复时被去掉或换回的提示词，会在这台电脑上再留 30 天，方便找回；满 30 天的，在你下次打开侧边栏约 15 秒后删掉。总量超过 200 MB 时，先删 7 天以前的。可以在「历史」最下面的「找回稿子」里提前彻底删掉。它们不会作为留底上传，也不进云端备份。</li>
 <li>在 X 上点帖子下面的「存」存下的帖子（「素材」）：帖子地址、作者的名字和 @账号、帖子文字、发布时间、喜欢数和浏览数、你存它的时间，以及你加的标签和备注。不点就不存。</li>
 <li>在任意网页选中文字后，用右键菜单「存到长文发布 · 素材」存下的网页摘录（同在「素材」里）：选中的文字（最多 5000 字）、网页标题和地址、网站名、你存它的时间，以及你加的标签和备注。只存你选中的文字，不存网页的其他内容；不点这一项就不存。</li>
 <li>如果你在设置中填写了图像 API key 列表、API Base URL、启用条目、key 测试状态和封面提示词配置，它们会保存在本地扩展存储中。</li>
 <li>如果你选择了本地图片文件夹，会保存对应的文件夹授权句柄。</li>
-<li>你粘贴或拖进草稿的图片、跟着 Markdown 一起拖进来的图片，以及你裁好放进草稿的图片，存在这个浏览器里（每张最多 16 MB）。只要草稿、待写入的草稿或历史里还有一处用到它，就会留着。都不再用到、而且存了超过 24 小时的，会在你下次打开侧边栏约 15 秒后删掉。这些图片不会进 Google Drive 备份。</li>
+<li>你粘贴或拖进草稿的图片、跟着 Markdown 一起拖进来的图片，以及你裁好放进草稿的图片，存在这个浏览器里（每张最多 16 MB）。只要草稿、待写入的草稿、历史或「找回稿子」里还有一处用到它，就会留着。都不再用到、而且存了超过 24 小时的，会在你下次打开侧边栏约 15 秒后删掉。这些图片不会进 Google Drive 备份。</li>
 <li>历史：你从侧边栏写进 X 的文章（没写成的也算）、替换 X 文章之前存下的原文，和还没写进 X 的草稿，都把全文连同标题、时间、结果、来源文件名和 X 文章链接存在这个浏览器里，显示在侧边栏的历史中。写入记录和替换前的原文合计最多 200 篇，超出时先删最旧的；自动留下的草稿只留最近 5 篇；你自己「存起来」的草稿一直留着，直到你删掉。</li>
 <li>你的提示词（「提示词」页）：名称、内容、用途、标签、置顶、使用次数，以及你给图片提示词加的示例图（示例图只存在这个浏览器里）。</li>
 <li>你做的或选用的封面，存在这个浏览器里：最多 60 张或 64 MB，超出时先删最旧的、没用过的。</li>
@@ -125,9 +126,10 @@ nav { display: flex; gap: 16px; margin-top: 12px; font-size: 13px; }
 <h3>What It Stores</h3>
 <ul>
 <li>Draft text in Chrome extension local storage, so reopening the side panel can restore your draft.</li>
+<li>Drafts and saved clips that you replace or delete, and prompts removed or changed back when you undo a cloud restore, stay on this computer for 30 more days so that you can get them back; after that they are deleted about 15 seconds after you next open the side panel. When they take up more than 200 MB, those older than 7 days go first. You can delete them for good sooner under "Recover drafts" at the bottom of History. These copies are not uploaded and are not part of the cloud backup.</li>
 <li>Your image API keys, API base URLs, active-key choice, key test status, and cover prompt profiles, if you fill them in Settings.</li>
 <li>Local image folder handles, if you choose a folder.</li>
-<li>Pictures you paste or drag into a draft, pictures dropped together with a Markdown file, and pictures you crop and put in a draft, kept in this browser (up to 16 MB each). A picture stays as long as the draft, a draft waiting to be written or History still uses it. One that nothing uses any more, and that was saved more than 24 hours ago, is deleted about 15 seconds after you next open the side panel. These pictures are not included in Google Drive backups.</li>
+<li>Pictures you paste or drag into a draft, pictures dropped together with a Markdown file, and pictures you crop and put in a draft, kept in this browser (up to 16 MB each). A picture stays as long as the draft, a draft waiting to be written, History or Recover drafts still uses it. One that nothing uses any more, and that was saved more than 24 hours ago, is deleted about 15 seconds after you next open the side panel. These pictures are not included in Google Drive backups.</li>
 <li>History: the articles you write to X from the side panel (writes that failed included), the text of an X article saved before it is replaced, and drafts not yet written to X are each kept in this browser in full, with their title, time, result, source file name and X article link, and shown in the side panel's History. Writes and replaced articles together are kept up to 200, the oldest going first; of the drafts kept automatically, only the latest 5 stay; drafts you save yourself with Save draft stay until you delete them.</li>
 <li>Your prompts (Prompts tab): their names, words, uses, tags and pins, how often you used them, and the example pictures you add to image prompts (example pictures stay in this browser only).</li>
 <li>Posts you save with 「存」 under a post on X (the 素材 tab): the post's address, its author's name and @handle, its words, when it was posted, its likes and views, when you saved it, and the tags and note you add. Nothing is saved until you click it.</li>
