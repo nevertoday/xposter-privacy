@@ -47,6 +47,7 @@ nav { display: flex; gap: 16px; margin-top: 12px; font-size: 13px; }
 <ul>
 <li>草稿文本会保存在 Chrome 扩展本地存储中，方便你重新打开侧边栏时恢复。</li>
 <li>换掉、删掉的稿子和素材，以及撤销云端恢复时被去掉或换回的提示词，会在这台电脑上再留 30 天，方便找回；满 30 天的，在你下次打开侧边栏约 15 秒后删掉。总量超过 200 MB 时，先删 7 天以前的。可以在「历史」最下面的「找回稿子」里提前彻底删掉。它们不会作为留底上传，也不进云端备份。</li>
+<li>更新到这一版后第一次打开侧边栏时，这台电脑上原有的稿子、待写入的草稿、历史、素材和提示词会整份留底，只放在这台电脑上，不上传，也不进云端备份。如果你从云端恢复过备份，恢复前的那份内容也在里面，包括设置，但不含 AI 接口密钥。留底满 30 天后，在你下次打开侧边栏约 15 秒后才删掉；一直不打开就会一直留着，卸载插件会一起删掉。在「找回稿子」里彻底删掉一篇，留底里的这一篇也一起删；点「全部彻底删掉」，会把整份留底一起删掉，包括素材、提示词和恢复前的那份。</li>
 <li>在 X 上点帖子下面的「存」存下的帖子（「素材」）：帖子地址、作者的名字和 @账号、帖子文字、发布时间、喜欢数和浏览数、你存它的时间，以及你加的标签和备注。不点就不存。</li>
 <li>在任意网页选中文字后，用右键菜单「存到长文发布 · 素材」存下的网页摘录（同在「素材」里）：选中的文字（最多 5000 字）、网页标题和地址、网站名、你存它的时间，以及你加的标签和备注。只存你选中的文字，不存网页的其他内容；不点这一项就不存。</li>
 <li>如果你在「设置 › AI 服务」里加了自己的 AI 服务，它的名称、地址、API key、文字和图片模型、选用哪个，以及测试结果，连同封面设置，都保存在这个浏览器里。</li>
@@ -132,6 +133,7 @@ nav { display: flex; gap: 16px; margin-top: 12px; font-size: 13px; }
 <ul>
 <li>Draft text in Chrome extension local storage, so reopening the side panel can restore your draft.</li>
 <li>Drafts and saved clips that you replace or delete, and prompts removed or changed back when you undo a cloud restore, stay on this computer for 30 more days so that you can get them back; after that they are deleted about 15 seconds after you next open the side panel. When they take up more than 200 MB, those older than 7 days go first. You can delete them for good sooner under "Recover drafts" at the bottom of History. These copies are not uploaded and are not part of the cloud backup.</li>
+<li>The first time you open the side panel after updating to this version, the drafts, drafts waiting to be written, History, saved clips and prompts already on this computer are copied in full. The copy stays on this computer; it is not uploaded and is not part of the cloud backup. If you have restored a cloud backup, it also includes what was here before that restore, with your settings but without your AI API keys. Once the copy is 30 days old, it is deleted only about 15 seconds after you next open the side panel; if you never open it, the copy stays until you remove the extension. Deleting one draft for good under "Recover drafts" also deletes that draft from the copy; "Delete all for good" there deletes the whole copy, with the clips, the prompts and what was here before the restore.</li>
 <li>If you add your own AI services in Settings › AI services: their names, addresses, API keys, text and image models, which one is in use and their test results, and your cover settings, all in this browser.</li>
 <li>The first time you press a prompt of your own on an X article's page, xPoster first says who the content goes to. Once you press Run, this computer remembers who that was (your account identifier and, with your own API, the service's id and its name or domain), so it does not stop again for the same one; a prompt with blanks for you to fill in stops every time. This record is not sent anywhere and is not in Google Drive backups.</li>
 <li>Local image folder handles, if you choose a folder.</li>
